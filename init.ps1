@@ -1,6 +1,7 @@
 # GSD Workspace Initialization Script
 # Copies all framework files to the parent directory and cleans up
 
+Set-Location $PSScriptRoot
 $DirName = Split-Path -Leaf (Get-Location)
 
 Write-Host ""

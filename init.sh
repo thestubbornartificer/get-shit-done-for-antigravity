@@ -2,6 +2,7 @@
 # GSD Workspace Initialization Script
 # Copies all framework files to the parent directory and cleans up
 
+cd "$(dirname "$0")" || exit
 dir_name="$(basename "$PWD")"
 
 echo ""
