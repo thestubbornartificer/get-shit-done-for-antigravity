@@ -137,9 +137,6 @@ rm -rf gsd-template
 
 Then run `/new-project` and follow the prompts.
 
-> [!TIP]
-> You can also use `/install` from a clean project to automate the installation above.
-
 ---
 
 ## 🔄 How It Works
@@ -288,7 +285,6 @@ No "trust me, it works." Every verification produces evidence:
 
 | Command | Purpose |
 |---------|---------|
-| `/install` | 📦 Install GSD from GitHub |
 | `/new-project` | 🆕 Deep questioning → `SPEC.md` |
 | `/new-milestone` | 🏁 Create milestone with phases |
 | `/complete-milestone` | 🎉 Archive completed milestone |
